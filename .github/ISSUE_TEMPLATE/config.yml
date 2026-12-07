@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Billing, licenses, and refunds
+    url: mailto:support@otomi.space
+    about: Questions about purchases, license keys, or refunds.
+  - name: Recover a lost license key
+    url: https://polar.sh/otomi/portal
+    about: Find your license key in the Polar customer portal.
+  - name: Report a security vulnerability
+    url: https://github.com/zxsuie/otomi-releases/security/advisories/new
+    about: Please report security issues privately, not as a public issue.

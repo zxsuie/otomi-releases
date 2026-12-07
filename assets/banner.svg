@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(239,233,222,0.04)" stroke-width="1" />
+      <circle cx="40" cy="40" r="1" fill="rgba(239,233,222,0.08)" />
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#FB7228" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FB7228" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="640" fill="#12110F" />
+  <rect width="1280" height="640" fill="url(#grid)" />
+  <rect width="1280" height="640" fill="url(#glow)" />
+
+  <!-- Outer Frame -->
+  <rect x="28" y="28" width="1224" height="584" rx="20" fill="none" stroke="rgba(239,233,222,0.10)" stroke-width="1" />
+
+  <!-- Top Bar: Brand Mark + Pill -->
+  <g transform="translate(80, 76)">
+    <g transform="scale(0.095)">
+      <rect x="0" y="0" width="512" height="512" rx="112" fill="#EFE9DE" />
+      <g transform="translate(80, 80) scale(0.6875)">
+        <path
+          fill="#12110F"
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M 448 148 L 448 340 A 108 108 0 0 1 340 448 L 172 448 A 108 108 0 0 1 64 340 L 64 172 A 108 108 0 0 1 172 64 L 364 64 L 364 148 Z M 364 148 L 172 148 A 24 24 0 0 0 148 172 L 148 340 A 24 24 0 0 0 172 364 L 340 364 A 24 24 0 0 0 364 340 Z"
+        />
+        <path fill="#1C1A18" d="M 364 64 L 364 148 L 336 148 Z" />
+        <path fill="#161513" d="M 364 148 L 448 148 L 364 176 Z" />
+        <path fill="#FB7228" d="M 364 64 L 448 148 L 364 148 Z" />
+      </g>
+    </g>
+    <text x="64" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5" fill="#EFE9DE">otomi</text>
+    <text x="150" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.5" fill="#8A847A">WINDOWS DESKTOP</text>
+  </g>
+
+  <g transform="translate(972, 80)">
+    <rect width="228" height="34" rx="17" fill="rgba(251,114,40,0.12)" stroke="rgba(251,114,40,0.35)" stroke-width="1" />
+    <circle cx="20" cy="17" r="4" fill="#FB7228" />
+    <text x="34" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#FB7228">LOCAL-FIRST HANDOVER</text>
+  </g>
+
+  <!-- Hero Headline -->
+  <text x="80" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#EFE9DE">Turn automation workflows into</text>
+  <text x="80" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#FB7228">client-ready handover guides.</text>
+
+  <text x="80" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="21" font-weight="400" fill="#AAA398">
+    Parse Make.com, n8n, and scripts. Keep client API keys in a local AES-256-GCM vault.
+  </text>
+
+  <!-- Three Pillar Cards -->
+  <g transform="translate(80, 422)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="356" height="128" rx="14" fill="#1C1A18" stroke="rgba(239,233,222,0.10)" stroke-width="1" />
+    <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#FB7228">01 / BLUEPRINT HUB</text>
+    <text x="24" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#EFE9DE">Flowchart &amp; Step Parser</text>
+    <text x="24" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="400" fill="#8A847A">Make.com, n8n JSON &amp; Python / Node</text>
+
+    <!-- Card 2 -->
+    <rect x="382" y="0" width="356" height="128" rx="14" fill="#1C1A18" stroke="rgba(239,233,222,0.10)" stroke-width="1" />
+    <text x="406" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#4CC38A">02 / CLIENT VAULT</text>
+    <text x="406" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#EFE9DE">AES-256-GCM Key Vault</text>
+    <text x="406" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="400" fill="#8A847A">PBKDF2 600k &amp; 30s clipboard clear</text>
+
+    <!-- Card 3 -->
+    <rect x="764" y="0" width="356" height="128" rx="14" fill="#1C1A18" stroke="rgba(239,233,222,0.10)" stroke-width="1" />
+    <text x="788" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#EFE9DE">03 / DOC STUDIO</text>
+    <text x="788" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#EFE9DE">BYOK &amp; Offline Guides</text>
+    <text x="788" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="400" fill="#8A847A">Markdown, HTML, PDF &amp; Word export</text>
+  </g>
+</svg>

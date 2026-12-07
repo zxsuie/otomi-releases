@@ -1,0 +1,73 @@
+name: Bug report
+description: Something in Otomi is not working as expected
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please do **not** include API keys, vault secrets, license keys, or client data. For security issues, see [SECURITY.md](https://github.com/zxsuie/otomi-releases/blob/main/SECURITY.md) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Otomi version
+      description: Shown in Settings, or in the installer file name.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Plan
+      options:
+        - Free
+        - Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Install or update
+        - Blueprint import or flowchart
+        - Doc Studio or AI generation
+        - Export (PDF, Word, HTML, Markdown)
+        - Client Vault
+        - License or checkout
+        - Backup or restore
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages
+      description: Remove any sensitive information first.
