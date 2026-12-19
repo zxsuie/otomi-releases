@@ -9,6 +9,8 @@ Keep every client's API keys in an isolated vault that never leaves your PC.
 
 <br />
 
+[Watch the interactive demo](https://app.supademo.com/demo/cmxt1xbq1000ht10j1tfmtoot?utm_source=link)
+
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20installer-FB7228?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/zxsuie/otomi-releases/releases/latest)
 
 [![Latest release](https://img.shields.io/github/v/release/zxsuie/otomi-releases?style=flat-square&color=050505&label=latest)](https://github.com/zxsuie/otomi-releases/releases/latest)
