@@ -163,6 +163,8 @@ Download the newest installer from Releases and run it. Your data is kept.
 - **Billing, licenses, and anything else:** support@otomi.space
 - **Security issues:** please do not open a public issue. See [SECURITY.md](SECURITY.md).
 
+Join the [Otomi Community on Discord](https://discord.gg/9NqkW47PdU) to report bugs, request features, and swap Make/n8n/Zapier handover tips with other builders.
+
 ---
 
 <p align="center">
